@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Thin Harness, Thick Infrastructure — Deterministic Agent Execution Pipeline">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Thin Harness, Thick Infrastructure — Model-Proof Agent Execution Stack">
   <defs>
     <linearGradient id="arch-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
@@ -15,7 +15,7 @@
   <rect x="0.5" y="0.5" width="899" height="249" rx="14" fill="url(#arch-bg-light)" stroke="#d0d7de" stroke-width="1"/>
 
   <!-- Header -->
-  <text x="28" y="34" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">THIN HARNESS, THICK INFRASTRUCTURE — DETERMINISTIC AGENT EXECUTION PIPELINE</text>
+  <text x="28" y="34" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">THIN HARNESS, THICK INFRASTRUCTURE — MODEL-PROOF AGENT EXECUTION STACK</text>
 
   <!-- Connectors between stage cards -->
   <line x1="182" y1="112" x2="198" y2="112" stroke="#0891b2" stroke-width="1.6" marker-end="url(#arrow-light)"/>
@@ -38,33 +38,33 @@
   <g>
     <rect x="200" y="54" width="154" height="116" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
     <rect x="200" y="54" width="154" height="3" rx="1.5" fill="#0284c7"/>
-    <text x="213" y="79" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">02 · MCP &amp; RETRIEVAL</text>
+    <text x="213" y="79" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">02 · MVCC &amp; FINALITY</text>
     <line x1="213" y1="88" x2="341" y2="88" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="213" y="109" fill="#1f2328" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">PG18 FTS + pgvector</text>
-    <text x="213" y="129" fill="#374151" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">bge-m3 Hybrid RRF</text>
-    <text x="213" y="149" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Vault out-of-context</text>
+    <text x="213" y="109" fill="#1f2328" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">txland (Blood + WASM)</text>
+    <text x="213" y="129" fill="#374151" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Proof.Proved Escrow</text>
+    <text x="213" y="149" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">OCC · NoStaleAdmit</text>
   </g>
 
   <!-- Node 03 -->
   <g>
     <rect x="372" y="54" width="154" height="116" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
     <rect x="372" y="54" width="154" height="3" rx="1.5" fill="#0891b2"/>
-    <text x="385" y="79" fill="#0891b2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">03 · DURABLE GRAPH</text>
+    <text x="385" y="79" fill="#0891b2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">03 · MCP &amp; RETRIEVAL</text>
     <line x1="385" y1="88" x2="513" y2="88" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="385" y="109" fill="#1f2328" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Restate 1.6 WAL</text>
-    <text x="385" y="129" fill="#374151" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Pydantic AI + Graph</text>
-    <text x="385" y="149" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Context Reset · OTel</text>
+    <text x="385" y="109" fill="#1f2328" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">PG18 FTS + pgvector</text>
+    <text x="385" y="129" fill="#374151" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">bge-m3 Hybrid RRF</text>
+    <text x="385" y="149" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Vault out-of-context</text>
   </g>
 
   <!-- Node 04 -->
   <g>
     <rect x="544" y="54" width="154" height="116" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
     <rect x="544" y="54" width="154" height="3" rx="1.5" fill="#0d9488"/>
-    <text x="557" y="79" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">04 · CRITIC &amp; ORACLE</text>
+    <text x="557" y="79" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">04 · DURABLE GRAPH</text>
     <line x1="557" y1="88" x2="685" y2="88" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="557" y="109" fill="#1f2328" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Author != Critic</text>
-    <text x="557" y="129" fill="#374151" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">FakeClock / Fuzzing</text>
-    <text x="557" y="149" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">ASan · TSan · UBSan</text>
+    <text x="557" y="109" fill="#1f2328" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Restate 1.6 WAL</text>
+    <text x="557" y="129" fill="#374151" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Pydantic AI + Graph</text>
+    <text x="557" y="149" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Context Reset · OTel</text>
   </g>
 
   <!-- Node 05 -->
@@ -73,16 +73,16 @@
     <rect x="716" y="54" width="156" height="3" rx="1.5" fill="#059669"/>
     <text x="729" y="79" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">05 · SHA CI GATES</text>
     <line x1="729" y1="88" x2="859" y2="88" stroke="#e5e7eb" stroke-width="1"/>
-    <text x="729" y="109" fill="#1f2328" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">tach DAG · ast-grep</text>
-    <text x="729" y="129" fill="#374151" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">pydantic-evals</text>
+    <text x="729" y="109" fill="#1f2328" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Author != Critic</text>
+    <text x="729" y="129" fill="#374151" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">pydantic-evals · AST</text>
     <text x="729" y="149" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">mutmut · perf p99.9</text>
   </g>
 
   <!-- Feedback Loop -->
   <path d="M 794 170 L 794 198 L 105 198 L 105 174" fill="none" stroke="#4f46e5" stroke-width="1.35" stroke-dasharray="5 4" marker-end="url(#arrow-loop-light)"/>
-  <rect x="260" y="187" width="380" height="20" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-  <text x="450" y="200.5" text-anchor="middle" fill="#4f46e5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500">commit SHA bound · deterministic re-run on gate failure</text>
+  <rect x="232" y="187" width="436" height="20" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="450" y="200.5" text-anchor="middle" fill="#4f46e5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500">commit SHA bound · zero-secret wire delivery · RFC 8785 audit</text>
 
   <!-- Footer Invariant -->
-  <text x="450" y="232" text-anchor="middle" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Model orchestration stays thin; durable state, secrets, retrieval, and verification live outside the prompt.</text>
+  <text x="450" y="232" text-anchor="middle" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Prompt glue decays every model release; transactional finality, formal proofs, isolation, and verification compound.</text>
 </svg>
